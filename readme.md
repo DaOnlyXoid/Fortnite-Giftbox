@@ -1,4 +1,4 @@
-# Fortnite Gift Box IDs
+# Fortnite Giftbox IDs
 
 ```md
 GiftBox:Cyclone = Astronomical Gift Popup
